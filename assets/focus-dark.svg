@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 205" width="840" height="205" role="img" aria-label="Core Focus: DSA and Linux">
+  <!-- Left Card: DSA -->
+  <g>
+    <rect x="1" y="1" width="406" height="203" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+    <path d="M1 13 Q1 1 13 1 H395 Q407 1 407 13 V38 H1 Z" fill="#161b22"/>
+    <line x1="1" y1="38" x2="407" y2="38" stroke="#30363d" stroke-width="1"/>
+    <text x="18" y="24" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+      <tspan fill="#d2a8ff">~/</tspan>dsa
+    </text>
+    <rect x="318" y="9" width="74" height="20" rx="10" fill="#211830" stroke="#6e40c9" stroke-width="1"/>
+    <text x="355" y="23" text-anchor="middle" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">O(log n)</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <circle cx="24" cy="64" r="3.5" fill="#d2a8ff"/>
+      <text x="38" y="68" fill="#e6edf3">Arrays, Strings &amp; Hashing</text>
+
+      <circle cx="24" cy="90" r="3.5" fill="#58a6ff"/>
+      <text x="38" y="94" fill="#e6edf3">Recursion, Sorting &amp; Searching</text>
+
+      <circle cx="24" cy="116" r="3.5" fill="#7ee787"/>
+      <text x="38" y="120" fill="#e6edf3">Linked Lists, Stacks &amp; Queues</text>
+
+      <circle cx="24" cy="142" r="3.5" fill="#8b949e"/>
+      <text x="38" y="146" fill="#8b949e">Trees, Graphs &amp; Dynamic Programming</text>
+    </g>
+
+    <!-- Complexity Sparkline -->
+    <g transform="translate(22, 160)">
+      <text x="0" y="9" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">complexity intuition</text>
+      <text x="364" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+        <tspan fill="#58a6ff">n log n</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#7ee787">n</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#d2a8ff">log n</tspan>
+      </text>
+      <line x1="0" y1="30" x2="364" y2="30" stroke="#30363d" stroke-width="1"/>
+      <path d="M0 29 Q120 27 210 21 T364 13" fill="none" stroke="#58a6ff" stroke-width="1.8" opacity="0.9"/>
+      <path d="M0 29 Q110 24 200 22 T364 19" fill="none" stroke="#7ee787" stroke-width="1.8" opacity="0.9"/>
+      <path d="M0 29 Q90 28 190 26.5 T364 25.5" fill="none" stroke="#d2a8ff" stroke-width="1.8" opacity="0.95"/>
+    </g>
+  </g>
+
+  <!-- Right Card: Linux -->
+  <g transform="translate(432, 0)">
+    <rect x="1" y="1" width="406" height="203" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+    <path d="M1 13 Q1 1 13 1 H395 Q407 1 407 13 V38 H1 Z" fill="#161b22"/>
+    <line x1="1" y1="38" x2="407" y2="38" stroke="#30363d" stroke-width="1"/>
+    <text x="18" y="24" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+      <tspan fill="#7ee787">~/</tspan>linux
+    </text>
+    <rect x="330" y="9" width="62" height="20" rx="10" fill="#13291b" stroke="#2ea043" stroke-width="1"/>
+    <text x="361" y="23" text-anchor="middle" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">tty1</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <circle cx="24" cy="64" r="3.5" fill="#7ee787"/>
+      <text x="38" y="68" fill="#e6edf3">Command Line &amp; Bash Scripting</text>
+
+      <circle cx="24" cy="90" r="3.5" fill="#58a6ff"/>
+      <text x="38" y="94" fill="#e6edf3">Filesystem, Permissions &amp; Pipes</text>
+
+      <circle cx="24" cy="116" r="3.5" fill="#d2a8ff"/>
+      <text x="38" y="120" fill="#e6edf3">Processes, Networking &amp; SSH</text>
+
+      <circle cx="24" cy="142" r="3.5" fill="#8b949e"/>
+      <text x="38" y="146" fill="#8b949e">Git Workflows, Dotfiles &amp; Automation</text>
+    </g>
+
+    <!-- Mini command bar -->
+    <rect x="18" y="160" width="372" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="30" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <tspan fill="#7ee787">$</tspan><tspan fill="#c9d1d9"> chmod +x practice.sh &amp;&amp; ./practice.sh</tspan>
+    </text>
+  </g>
+</svg>
